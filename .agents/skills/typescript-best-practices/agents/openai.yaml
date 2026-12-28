@@ -1,0 +1,5 @@
+interface:
+  display_name: "TypeScript Best Practices"
+  short_description: "Apply practical TypeScript type discipline"
+policy:
+  allow_implicit_invocation: false
